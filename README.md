@@ -5,25 +5,43 @@
 
 <p align="center">
   <a href="mailto:bozdemir.ib70@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-c14438?logo=Gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Hire%20Me-Let's%20Work%20Together-brightgreen?style=for-the-badge" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:bozdemir.ib70@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/bozdemir-ilyas/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0072b1?logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0072b1?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/ilyasBozdemir">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" />
   </a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=ilyasBozdemir" />
+  <img src="https://img.shields.io/badge/Open%20To-Freelance%20%26%20Full--Time-blue?style=flat-square" />
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-- 🔭 I build **full-stack web apps**, **cross-platform desktop apps** (Electron, WinForms), **browser extensions**, and **self-hosted backend infrastructure**
-- 🤖 I integrate **LLMs and AI APIs** directly into applications — from code-driven pipelines to AI-powered admin panels that operate autonomously
-- ⚙️ I design and operate my own **auth services**, **file storage layers**, **realtime modules**, and **per-project isolated instances** — rather than relying on third-party BaaS platforms
-- 🏛️ I apply layered architectural patterns (Onion, Clean, Hexagonal) and design patterns (CQRS, Event Sourcing, Repository, Mediator, and more) across all my projects
-- 🧠 I use **each language for what it's best at** — and when needed, I compile languages like Rust or C/C++ to **WebAssembly** to run them inside the JS/TS ecosystem or Node.js runtime at near-native speed
-- 📚 I genuinely enjoy **learning new languages** — picking up a new language is something I do for fun, not just necessity; every language teaches a different way to think about problems
-- 🛠️ I work across the full spectrum: from pixel-perfect UI and embedded tracking scripts to Kubernetes clusters
+I'm a software developer who works across the full depth of a system — not just the parts that are visible.
+
+On the surface, I build web apps, desktop apps, mobile apps, and browser extensions. But what I'm really focused on is the layer underneath: how the system is structured, how its pieces communicate, how it scales, and how it stays maintainable as it grows.
+
+I don't rely on third-party platforms to do the heavy lifting. I build and operate my own auth systems, file storage layers, realtime infrastructure, and per-tenant isolated instances — the same kind of architecture that powers products like Supabase or Firebase, but owned end-to-end.
+
+I apply clean architecture principles (Onion, Hexagonal, Clean), solid design patterns (CQRS, Event Sourcing, Repository, Mediator), and clean code practices across every project — not because it's trendy, but because systems built this way are easier to change, easier to test, and easier to hand off.
+
+When performance demands it, I go lower in the stack — writing in Rust, C, or C++ and compiling to WebAssembly to run near-native code inside the browser or Node.js runtime. I'm comfortable in a wide range of languages and I genuinely enjoy learning new ones; each language teaches a different way to model problems.
+
+Beyond software, I connect code to the physical world — building IoT systems with Raspberry Pi and Arduino that tie sensor data, hardware automation, and cloud-connected logic into unified pipelines.
+
+I integrate AI not as a feature add-on, but as a structural component — LLMs wired into application logic, RAG pipelines, content aggregation and summarization, semantic search, all implemented as first-class code.
+
+> The goal is always the same: build something that works well today and doesn't become a burden tomorrow.
 
 ---
 
@@ -42,7 +60,28 @@
 #### 🖥️ Desktop
 ![Electron](https://img.shields.io/badge/-Electron-47848F?logo=electron&logoColor=white&style=flat-square)
 ![WinForms](https://img.shields.io/badge/-WinForms-512BD4?logo=dotnet&logoColor=white&style=flat-square)
+
+#### 📱 Mobile
 ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?logo=react&logoColor=black&style=flat-square)
+![Android](https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=white&style=flat-square)
+![iOS](https://img.shields.io/badge/-iOS-000?logo=apple&logoColor=white&style=flat-square)
+![Swift](https://img.shields.io/badge/-Swift-F05138?logo=swift&logoColor=white&style=flat-square)
+
+> Swift & iOS — foundational level; familiar with the ecosystem, UIKit basics, and Xcode toolchain
+
+#### 🔌 IoT, Embedded Systems & Hardware Automation
+> I bridge software with the physical world — building smart automation systems that connect hardware, sensors, and cloud-connected logic:
+
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white&style=flat-square)
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?logo=raspberrypi&logoColor=white&style=flat-square)
+
+- 🧠 **Raspberry Pi** — full Linux environment on the edge; runs Node.js, Python, or compiled binaries as a local server, data collector, or automation controller
+- ⚙️ **Arduino** — low-level microcontroller programming for sensor reading, motor control, and real-time hardware interaction
+- 📡 **Sensor Integration** — temperature, humidity, motion, distance, light — read, process, and act on physical data in real time
+- 🌐 **IoT Architecture** — devices publish data via MQTT or HTTP to a central broker; processed server-side, stored in time-series or relational DBs, visualized on dashboards
+- 🏠 **Smart Automation** — trigger-based logic connecting hardware events to software actions: alerts, actuators, notifications, remote control
+- 🔗 **Edge + Cloud hybrid** — local processing on the device for low-latency decisions, synced to cloud for storage, analytics, and remote management
+- 📲 **Hardware ↔ App bridge** — IoT devices communicate with web dashboards, mobile apps, or desktop clients through the same API-first architecture I apply everywhere
 
 #### 🏛️ Architecture & Design Patterns
 > I design systems with maintainability and scalability in mind from day one:
@@ -159,9 +198,24 @@
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white&style=flat-square)
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black&style=flat-square)
 
-**Monitoring & Observability**
+**Monitoring, Observability & Alerting**
 ![Grafana](https://img.shields.io/badge/-Grafana-F46800?logo=grafana&logoColor=white&style=flat-square)
+![Prometheus](https://img.shields.io/badge/-Prometheus-E6522C?logo=prometheus&logoColor=white&style=flat-square)
 ![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?logo=elasticsearch&logoColor=white&style=flat-square)
+![Loki](https://img.shields.io/badge/-Loki-F5A623?logo=grafana&logoColor=white&style=flat-square)
+
+- 📊 **Prometheus** — metrics scraping, custom exporters, time-series storage; exposes app internals as queryable data
+- 📈 **Grafana** — dashboards built on top of Prometheus, Loki, and Elasticsearch; from infra health to business metrics in one view
+- 📋 **Loki** — log aggregation without indexing overhead; paired with Grafana for correlated logs + metrics in the same timeline
+- 🔔 **Alerting pipelines** — threshold-based and anomaly alerts routed through Grafana Alertmanager, PagerDuty-style escalation chains, or custom notification endpoints
+- 🧵 **Distributed tracing** — request tracing across microservices to pinpoint latency and failure points
+
+**Webhooks & Event Integration**
+- 🪝 **Inbound webhooks** — receive and process events from third-party platforms (payment gateways, Git providers, form tools, IoT devices) with signature verification and idempotency handling
+- 📤 **Outbound webhooks** — notify external systems on internal state changes; retry logic, delivery guarantees, dead-letter queues
+- 🔗 **Event bus integration** — Kafka and RabbitMQ as the backbone for decoupled, async communication between services
+- ⚡ **Realtime event pipelines** — WebSocket broadcasting, SSE streams, and pub/sub patterns for live UI updates triggered by backend events
+- 🔁 **Webhook orchestration** — chaining multiple services through event triggers; one action in system A automatically propagates through B, C, and D without tight coupling
 
 #### 🛠️ Tooling, Runtimes & Build Ecosystem
 > I stay current with the modern JavaScript/TypeScript tooling landscape and adopt faster alternatives as they mature:
@@ -200,6 +254,34 @@
 
 ---
 
+#### ⛓️ Blockchain, Web3 & Decentralized Systems
+
+![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?logo=ethereum&logoColor=white&style=flat-square)
+![Solidity](https://img.shields.io/badge/-Solidity-363636?logo=solidity&logoColor=white&style=flat-square)
+![NEAR](https://img.shields.io/badge/-NEAR_Protocol-000?logo=near&logoColor=white&style=flat-square)
+![Web3.js](https://img.shields.io/badge/-Web3.js-F16822?logo=web3dotjs&logoColor=white&style=flat-square)
+
+- 📝 **Smart Contract Development** — written and deployed Solidity contracts on Ethereum; understand the EVM execution model, gas mechanics, storage layout, and common vulnerability patterns (reentrancy, overflow, access control)
+- 🔐 **Wallet & Auth integration** — connecting dApps to MetaMask and other Web3 wallets; signing messages for authentication without passwords
+- 🌐 **NEAR Protocol** — familiar with NEAR's account model and its positioning as an AI-friendly chain; WebAssembly-based smart contracts and the cross-shard architecture that sets it apart from EVM chains
+- 🤖 **Blockchain × AI** — understanding of how AI agents interact with on-chain data and smart contracts; decentralized compute and verifiable inference as emerging patterns
+- 🧩 **dApp architecture** — frontend connecting to on-chain state via RPC providers; event listening, transaction lifecycle, and handling chain reorganizations gracefully
+
+---
+
+#### 🔏 Digital Signatures, Timestamping & Document Integrity
+
+> I understand the cryptographic and legal foundations of document signing — and I integrate these into software systems correctly:
+
+- ✍️ **Electronic & Digital Signatures** — understand the distinction between simple e-signatures and cryptographically verifiable digital signatures (PKI-based, X.509 certificates); know where each is legally applicable
+- ⏱️ **Trusted Timestamping (RFC 3161)** — embedding cryptographic timestamps into signed documents to prove a document existed in a specific state at a specific point in time; relevant for legal, notarial, and audit contexts
+- 🏛️ **Regulatory compliance** — work within officially recognized signature infrastructures (e-Devlet, TÜBİTAK BİLGEM, PTT e-imza in Turkey); self-issued certificates have no legal standing and I design systems accordingly
+- 🔐 **PKI fundamentals** — certificate chains, CA trust hierarchies, certificate revocation (CRL / OCSP), and how signing pipelines validate document authenticity end-to-end
+- 📄 **Document integrity pipelines** — hash-based tamper detection, signed PDF generation (PAdES), and audit trail systems that can prove a document has not been altered after signing
+- 🔗 **Hybrid approaches** — combining traditional PKI signatures with blockchain-anchored timestamping for immutable, decentralized proof of existence
+
+---
+
 #### 💬 Languages & Runtimes
 
 > I pick the right tool for the job — and I'm comfortable going deep in whichever language a problem demands:
@@ -216,6 +298,8 @@
 ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white&style=flat-square)
 ![Elixir](https://img.shields.io/badge/-Elixir-4B275F?logo=elixir&logoColor=white&style=flat-square)
 ![Erlang](https://img.shields.io/badge/-Erlang-A90533?logo=erlang&logoColor=white&style=flat-square)
+![Swift](https://img.shields.io/badge/-Swift-F05138?logo=swift&logoColor=white&style=flat-square)
+![Solidity](https://img.shields.io/badge/-Solidity-363636?logo=solidity&logoColor=white&style=flat-square)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?logo=gnubash&logoColor=white&style=flat-square)
 ![WebAssembly](https://img.shields.io/badge/-WebAssembly-654FF0?logo=webassembly&logoColor=white&style=flat-square)
 
@@ -264,26 +348,77 @@
 
 ---
 
-<details>
-<summary>📊 GitHub Stats</summary>
-<br/>
-<img src="https://github-readme-stats.vercel.app/api?username=ilyasBozdemir&show_icons=true&theme=merko"/>
-</details>
+### 📊 GitHub Activity & Stats
 
-<details>
-<summary>💬 Most Used Languages</summary>
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyasBozdemir&layout=compact"/>
-</details>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ilyasBozdemir&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyasBozdemir&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" height="180"/>
+</p>
 
-<details>
-<summary>🏆 Profile Trophy</summary>
-<br/>
-<img src="https://github-profile-trophy.vercel.app/?username=ilyasbozdemir" alt="ilyasbozdemir"/>
-</details>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ilyasbozdemir&theme=tokyonight&hide_border=true" />
+</p>
 
-<details>
-<summary>🔥 Streak Stats</summary>
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ilyasbozdemir"/>
-</details>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ilyasbozdemir&theme=tokyonight&no-frame=true&row=1&column=7" />
+</p>
+
+---
+
+### 🗺️ Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ilyasBozdemir&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+### 🤝 Let's Build Something
+
+<p align="center">
+  <a href="mailto:bozdemir.ib70@gmail.com">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Hire%20Me-bozdemir.ib70%40gmail.com-brightgreen?style=for-the-badge" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:bozdemir.ib70@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/bozdemir-ilyas/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/ilyasBozdemir">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 📈 Profile Metrics
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/ilyasBozdemir?label=Followers&style=social" />
+  <img src="https://img.shields.io/github/stars/ilyasBozdemir?label=Stars&style=social" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=ilyasBozdemir" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Platform%20Engineering-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Lives-Turkey-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/Languages-Polyglot%20Developer-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20To-New%20Opportunities-brightgreen?style=flat-square" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Loves-Clean%20Code-blueviolet?style=flat-square" />
+  <img src="https://img.shields.io/badge/Practices-DDD%20%7C%20CQRS%20%7C%20Clean%20Arch-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Builds-Self--Hosted%20Infra-informational?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ships-Web%20%7C%20Desktop%20%7C%20Mobile-ff69b4?style=flat-square" />
+</p>
+
+---
+
+<p align="center">
+  <i>"First, solve the problem. Then, write the code."</i>
+</p>
