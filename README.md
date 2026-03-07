@@ -27,21 +27,19 @@
 
 ### 🧑‍💻 About Me
 
-I'm a software developer who works across the full depth of a system — not just the parts that are visible.
+I started writing code to solve problems, and somewhere along the way I got obsessed with how systems are built — not just whether they work, but whether they'll still make sense six months from now when someone else (or future me) has to touch them.
 
-On the surface, I build web apps, desktop apps, mobile apps, and browser extensions. But what I'm really focused on is the layer underneath: how the system is structured, how its pieces communicate, how it scales, and how it stays maintainable as it grows.
+These days I work across the full stack: web, desktop, mobile, browser extensions, IoT, and everything in between. I build my own infrastructure instead of renting it — auth, storage, realtime, per-tenant isolation — because I like understanding what's actually happening inside the box.
 
-I don't rely on third-party platforms to do the heavy lifting. I build and operate my own auth systems, file storage layers, realtime infrastructure, and per-tenant isolated instances — the same kind of architecture that powers products like Supabase or Firebase, but owned end-to-end.
+I care a lot about architecture. Not in a theoretical way, but in a "this decision will hurt us in three months" kind of way. Clean code, SOLID principles, CQRS, event sourcing, hexagonal architecture — these aren't buzzwords to me, they're the difference between a codebase that stays healthy and one that slowly becomes a burden.
 
-I apply clean architecture principles (Onion, Hexagonal, Clean), solid design patterns (CQRS, Event Sourcing, Repository, Mediator), and clean code practices across every project — not because it's trendy, but because systems built this way are easier to change, easier to test, and easier to hand off.
+When the problem calls for it, I go lower in the stack. I've written Rust and C++ compiled to WebAssembly, running inside a browser or Node.js at near-native speed. I enjoy learning new languages — not for the resume, but because every language forces you to think differently.
 
-When performance demands it, I go lower in the stack — writing in Rust, C, or C++ and compiling to WebAssembly to run near-native code inside the browser or Node.js runtime. I'm comfortable in a wide range of languages and I genuinely enjoy learning new ones; each language teaches a different way to model problems.
+I've also spent time at the edges: Solidity on Ethereum, smart contracts on NEAR, IoT pipelines with Raspberry Pi and Arduino, digital signatures with PKI infrastructure, AI pipelines with LLMs wired directly into application logic.
 
-Beyond software, I connect code to the physical world — building IoT systems with Raspberry Pi and Arduino that tie sensor data, hardware automation, and cloud-connected logic into unified pipelines.
+I don't use tools because they're popular. I use them because they're the right fit — and I'm comfortable admitting when something simpler would work better.
 
-I integrate AI not as a feature add-on, but as a structural component — LLMs wired into application logic, RAG pipelines, content aggregation and summarization, semantic search, all implemented as first-class code.
-
-> The goal is always the same: build something that works well today and doesn't become a burden tomorrow.
+> If you're building something ambitious and you need someone who thinks about the whole system, not just their slice of it — let's talk.
 
 ---
 
@@ -420,5 +418,5 @@ I integrate AI not as a feature add-on, but as a structural component — LLMs w
 ---
 
 <p align="center">
-  <i>"First, solve the problem. Then, write the code."</i>
+  <i>"If you're building something ambitious and you need someone who thinks about the whole system, not just their slice of it — let's talk."</i>
 </p>
